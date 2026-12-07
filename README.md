@@ -1,6 +1,6 @@
 # High-Dimensional Moderate Deviations and Gaussian Bootstrap over Rectangles
 
-This repository accompanies the December 6, 2026 manuscript. The [correspondence table](lean/CORRESPONDENCE.md) links each of its 21 numbered results to the Lean theorems that implement it. The same document records two proof details relevant to the printed text. The [corrected PDF](paper/Moderate_Deviations_One_Sided_Gap_DC.pdf), [LaTeX source](paper/Moderate_Deviations_One_Sided_Gap_DC.tex), and [SHA-256 digests](paper/SHA256SUMS) identify the edition. The verification script checks each numbered statement against the text reviewed in Lean before it builds the proofs.
+This repository accompanies the December 6, 2026 manuscript. The [correspondence table](lean/CORRESPONDENCE.md) links each of its 21 numbered results to the Lean theorems that implement it. The [manuscript PDF](paper/Moderate_Deviations_One_Sided_Gap_DC.pdf), [LaTeX source](paper/Moderate_Deviations_One_Sided_Gap_DC.tex), and [SHA-256 digests](paper/SHA256SUMS) identify the edition. The verification script checks each numbered statement against the text reviewed in Lean before it builds the proofs.
 
 With Python 3 and [Elan](https://github.com/leanprover/elan) installed, run the following command from the repository root.
 

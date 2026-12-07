@@ -4,7 +4,7 @@ namespace ModerateDeviations
 
 /-- A strict population tail on the positive half-line can be paired with an
 antitone tail that is flat at the nominal level. The two relative error checks
-at the printed brackets then hold, although the left quantile is below both.
+at brackets chosen without slack then hold, although the left quantile is below both.
 Here the level and error tolerance are both one eighth. -/
 theorem flat_tail_at_lower_bracket :
     let p := fun x : ℝ => 1 / (5 + 2*x)
