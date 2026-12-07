@@ -1,1 +1,13 @@
-# moderate-deviations-rectangles
+# High-Dimensional Moderate Deviations and Gaussian Bootstrap over Rectangles
+
+This repository accompanies the December 6, 2026 manuscript. The [correspondence table](lean/CORRESPONDENCE.md) links each of its 21 numbered results to the Lean theorems that implement it. The same document records two proof details relevant to the printed text. The [reviewed PDF](paper/Moderate_Deviations_One_Sided_Gap_DC.pdf) and its [SHA-256 digest](paper/SHA256SUMS) identify the edition.
+
+Install [Elan](https://github.com/leanprover/elan), then run the following command from the repository root.
+
+```sh
+bash lean/scripts/verify.sh
+```
+
+The script uses Lean 4.19.0 and checks out the [public rectangle CLT release](https://github.com/VC2015/rectangle-clt-singular/tree/d54a236fd0d1579dd3770a46e05e1a120d1e26c8) at a fixed commit. The [Lake manifest](lean/lake-manifest.json) pins mathlib, generic chaining, and the other public packages. A clean build requires network access to GitHub and to mathlib’s binary cache. No private dependency or access token is required after cloning this repository.
+
+[PaperAudit.lean](lean/PaperAudit.lean) groups the formal theorems in manuscript order and checks their transitive axioms. [Audit.lean](lean/Audit.lean) also inspects the supporting declarations. Both accept only propositional extensionality, classical choice and quotient soundness. The comparison between printed mathematics and Lean types is documented separately from these kernel checks.

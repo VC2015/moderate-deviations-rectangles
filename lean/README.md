@@ -1,0 +1,1 @@
+To build the Lean project, run `bash lean/scripts/verify.sh` from the repository root. The [manuscript correspondence](CORRESPONDENCE.md) gives the statement numbers, page references, and proof qualifications for this edition.

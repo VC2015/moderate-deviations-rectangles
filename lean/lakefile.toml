@@ -1,0 +1,16 @@
+name = "moderate_deviations"
+version = "0.1.0"
+defaultTargets = ["ModerateDeviations"]
+
+[[require]]
+name = "rectangle_clt_arxiv_v1"
+path = "../.deps/public-rectangle-clt/lean-rectangle-clt-arxiv-v1"
+
+[[lean_lib]]
+name = "ModerateDeviations"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "PaperAudit"
