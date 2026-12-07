@@ -32,6 +32,7 @@ if [[ -n "$(git -C "$checkout" status --porcelain --untracked-files=no)" ]]; the
 fi
 
 (cd "$package_dir/.." && sha256sum -c paper/SHA256SUMS)
+python3 "$package_dir/scripts/check_manuscript.py"
 
 cd -- "$package_dir"
 lake exe cache get
