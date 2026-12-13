@@ -24,4 +24,4 @@ jobs:
           ./elan-init -y --default-toolchain none --no-modify-path
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Build, check the manuscript correspondence, and audit the axioms
-        run: bash lean/scripts/verify.sh
+        run: bash lean/scripts/verify_v2.sh
